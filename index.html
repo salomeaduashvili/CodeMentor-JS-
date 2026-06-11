@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeMentor JS — ისწავლე JavaScript</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="icon" href="./images/97cc8daf-2f7c-41c1-82da-97a47fa78a43.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-logo">
+        <span class="bracket">{</span><span class="name">CodeMentor JS</span
+        ><span class="bracket">}</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#courses">კურსები</a></li>
+        <li><a href="#topics">თემები</a></li>
+        <li><a href="#" class="nav-cta">დაიწყე სწავლა</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-glow-2"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge">JavaScript, HTML, CSS & DOM</div>
+
+        <h1>
+          ისწავლე<br />
+          <span class="accent">JavaScript</span><br />
+          <span class="thin">სწორად.</span>
+        </h1>
+
+        <p class="hero-desc">
+          CodeMentor JS — სასწავლო პლათფორმა, სადაც ნებისმიერ დონეზე შეძლებ
+          ვებ-ტექნოლოგიების შესწავლას: JavaScript-იდან DOM-მანიპულაციამდე.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="num">36+</div>
+            <div class="label">გაკვეთილი</div>
+          </div>
+          <div class="stat-item">
+            <div class="num">4</div>
+            <div class="label">მოდული</div>
+          </div>
+          <div class="stat-item">
+            <div class="num">100+</div>
+            <div class="label">პრაქტიკული დავალება</div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#courses" class="btn-primary">კურსების ნახვა →</a>
+          <a href="#how" class="btn-secondary">☞ როგორ მუშაობს</a>
+        </div>
+      </div>
+
+      <!-- code window -->
+      <div class="hero-code">
+        <div class="code-titlebar">
+          <div class="dot-row">
+            <span class="dot-btn red"></span>
+            <span class="dot-btn yellow"></span>
+            <span class="dot-btn green"></span>
+          </div>
+          <span class="code-filename">lesson-01.js</span>
+        </div>
+        <div class="code-body">
+          <div>
+            <span class="ln">1</span
+            ><span class="cmt">// ნაბიჯი პირველი: ცვლადები</span>
+          </div>
+          <div>
+            <span class="ln">2</span><span class="kw">const</span>
+            <span class="fn">name</span> =
+            <span class="str">"JavaScript"</span>;
+          </div>
+          <div>
+            <span class="ln">3</span><span class="kw">let</span>
+            <span class="fn">level</span> = <span class="num">0</span>;
+          </div>
+          <div><span class="ln">4</span>&nbsp;</div>
+          <div>
+            <span class="ln">5</span
+            ><span class="cmt">// ფუნქციის განსაზღვრა</span>
+          </div>
+          <div>
+            <span class="ln">6</span><span class="kw">function</span>
+            <span class="fn">greet</span>(lang) {
+          </div>
+          <div>
+            <span class="ln">7</span>&nbsp; <span class="kw">return</span>
+            <span class="str"
+              >`გამარჯობა, <span class="fn">${lang}</span>!`</span
+            >;
+          </div>
+          <div><span class="ln">8</span>}</div>
+          <div><span class="ln">9</span>&nbsp;</div>
+          <div>
+            <span class="ln">10</span
+            ><span class="cmt">// DOM-თან სამუშაო</span>
+          </div>
+          <div>
+            <span class="ln">11</span><span class="obj">document</span>.<span
+              class="prop"
+              >querySelector</span
+            >(<span class="str">"#app"</span>)
+          </div>
+          <div>
+            <span class="ln">12</span>&nbsp; .<span class="prop"
+              >textContent</span
+            >
+            = <span class="fn">greet</span>(name);
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── COURSES ─── -->
+    <section id="courses">
+      <div class="courses-header">
+        <div>
+          <div class="section-label">// კურსები</div>
+          <h2 class="section-title">
+            4 მოდული, <span style="color: var(--js)">სრული გზა</span>
+          </h2>
+          <p class="section-sub">
+            ნულიდან პროფესიონალ დეველოპერამდე — ვებ-ტექნოლოგიების სრული
+            შესწავლა.
+          </p>
+        </div>
+      </div>
+
+      <div class="courses-grid">
+        <div class="course-card" data-lang="js">
+          <div class="card-strip"></div>
+          <div class="card-header">
+            <span class="lang-badge">JavaScript</span>
+            <span class="card-level">დამწყები → შუა</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">JavaScript საფუძვლები</div>
+            <div class="card-desc">
+              ცვლადები, ფუნქციები, ობიექტები, მასივები, ასინქრონული კოდი —
+              ყველაფერი ნულიდან.
+            </div>
+            <div class="card-topics">
+              <span class="topic-chip">variables</span>
+              <span class="topic-chip">functions</span>
+              <span class="topic-chip">arrays</span>
+              <span class="topic-chip">objects</span>
+              <span class="topic-chip">async/await</span>
+              <span class="topic-chip">ES6+</span>
+            </div>
+            <div class="card-meta">
+              <div class="meta-item">
+                <span class="meta-icon">📖</span> 24 გაკვეთილი
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">⏱</span> ~48 საათი
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-lang="html">
+          <div class="card-strip"></div>
+          <div class="card-header">
+            <span class="lang-badge">HTML</span>
+            <span class="card-level">საბაზო</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">HTML სტრუქტურა</div>
+            <div class="card-desc">
+              სემანტური HTML, ფორმები, ხელმისაწვდომობა და ვებ-გვერდების სწორი
+              სტრუქტურა.
+            </div>
+            <div class="card-topics">
+              <span class="topic-chip">semantic</span>
+              <span class="topic-chip">forms</span>
+              <span class="topic-chip">tables</span>
+              <span class="topic-chip">meta tags</span>
+              <span class="topic-chip">accessibility</span>
+            </div>
+            <div class="card-meta">
+              <div class="meta-item">
+                <span class="meta-icon">📖</span> 6 გაკვეთილი
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">⏱</span> ~12 საათი
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-lang="css">
+          <div class="card-strip"></div>
+          <div class="card-header">
+            <span class="lang-badge">CSS</span>
+            <span class="card-level">საბაზო</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">CSS სტილიზაცია</div>
+            <div class="card-desc">
+              Flexbox, Grid, Responsive Design — მარჯვე ვებ-გვერდების შექმნა.
+            </div>
+            <div class="card-topics">
+              <span class="topic-chip">flexbox</span>
+              <span class="topic-chip">grid</span>
+              <span class="topic-chip">animations</span>
+              <span class="topic-chip">responsive</span>
+            </div>
+            <div class="card-meta">
+              <div class="meta-item">
+                <span class="meta-icon">📖</span> 6 გაკვეთილი
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">⏱</span> ~12 საათი
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" data-lang="dom">
+          <div class="card-strip"></div>
+          <div class="card-header">
+            <span class="lang-badge">DOM</span>
+            <span class="card-level">საბაზო</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">DOM მანიპულაცია</div>
+            <div class="card-desc">
+              ელემენტების შერჩევა, ივენთების მართვა, დინამიური კონტენტი
+            </div>
+            <div class="card-topics">
+              <span class="topic-chip">querySelector</span>
+              <span class="topic-chip">events</span>
+              <span class="topic-chip">classList</span>
+            </div>
+            <div class="card-meta">
+              <div class="meta-item">
+                <span class="meta-icon">📖</span> 4 გაკვეთილი
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">⏱</span> ~8 საათი
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="how-layout">
+        <div>
+          <div class="section-label">// პროცესი</div>
+          <h2 class="section-title">
+            როგორ მუშაობს<br /><span style="color: var(--js)">სწავლა?</span>
+          </h2>
+          <p class="section-sub" style="margin-bottom: 48px">
+            სტრუქტურირებული გზა — ნული ცოდნიდან პრაქტიკულ უნარებამდე.
+          </p>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">01.</div>
+              <div class="step-text">
+                <h3>აირჩიე მოდული</h3>
+                <p>
+                  JavaScript, HTML, CSS ან DOM — განსაზღვრე, სად გინდა დაიწყო.
+                  თითოეული მოდული დამოუკიდებლადაც შეიძლება გაიაროს.
+                </p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">02.</div>
+              <div class="step-text">
+                <h3>წაიკითხე კონცეფცია</h3>
+                <p>
+                  თითოეული გაკვეთილი მოიცავს ახსნა-განმარტებას, კოდის მაგალითებს
+                  და ვიზუალურ სქემებს.
+                </p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">03.</div>
+              <div class="step-text">
+                <h3>ივარჯიშე პრაქტიკაში</h3>
+                <p>
+                  ინტეგრირებული კოდ-ედიტორი საშუალებას გაძლევს პირდაპირ
+                  ბრაუზერში გამოსცადო შესწავლილი.
+                </p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">04.</div>
+              <div class="step-text">
+                <h3>გადახე შემდეგ დონეს</h3>
+                <p>
+                  პროგრეს-სისტემა ითვალისწინებს შენს ტემპს — სწავლობ იმ
+                  სიჩქარით, რა სიჩქარითაც გინდა.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="terminal">
+          <div class="term-bar">
+            <div class="dot-row">
+              <span class="dot-btn red"></span>
+              <span class="dot-btn yellow"></span>
+              <span class="dot-btn green"></span>
+            </div>
+            <span class="term-title">codementor ~ dom-lesson-07</span>
+          </div>
+          <div class="term-body">
+            <div>
+              <span class="prompt">→</span>
+              <span class="cmd">lesson.start("DOM Events")</span>
+            </div>
+            <div><span class="out">✓ გაკვეთილი: addEventListener</span></div>
+            <div><span class="out-dim"> ─────────────────────────</span></div>
+            <div>&nbsp;</div>
+            <div><span class="out-dim"> const btn = document</span></div>
+            <div><span class="out-dim"> .querySelector("#myBtn");</span></div>
+            <div>&nbsp;</div>
+            <div><span class="out-dim"> btn.addEventListener(</span></div>
+            <div><span class="out-dim"> "click", () => {</span></div>
+            <div><span class="out"> console.log("დაიჭირა!");</span></div>
+            <div><span class="out-dim"> });</span></div>
+            <div>&nbsp;</div>
+            <div>
+              <span class="prompt">→</span>
+              <span class="cmd">lesson.run()</span>
+            </div>
+            <div><span class="out">✓ შესრულდა წარმატებით</span></div>
+            <div><span class="out">✓ პროგრესი: 7/28</span></div>
+            <div>&nbsp;</div>
+            <div>
+              <span class="prompt">→</span> <span class="cursor"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TOPICS ─── -->
+    <section id="topics">
+      <div class="topics-header">
+        <div class="section-label">// შინაარსი</div>
+        <h2 class="section-title">რა ისწავლება</h2>
+        <p class="section-sub">ყველა მნიშვნელოვანი თემა.</p>
+      </div>
+
+      <div class="topics-tabs">
+        <button class="tab-btn active-js">JavaScript</button>
+        <button class="tab-btn active-html">HTML</button>
+        <button class="tab-btn active-css">CSS</button>
+        <button class="tab-btn active-dom">DOM</button>
+      </div>
+
+      <div class="topics-grid">
+        <div class="topic-card">
+          <div class="topic-icon">📦</div>
+          <div class="topic-name">ცვლადები</div>
+          <div class="topic-count">var, let, const</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">⚡</div>
+          <div class="topic-name">ფუნქციები</div>
+          <div class="topic-count">arrow fn, closures</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🔁</div>
+          <div class="topic-name">ციკლები</div>
+          <div class="topic-count">for, while, forEach</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🏗️</div>
+          <div class="topic-name">ობიექტები</div>
+          <div class="topic-count">methods, prototype</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">📋</div>
+          <div class="topic-name">მასივები</div>
+          <div class="topic-count">map, filter, reduce</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">⏳</div>
+          <div class="topic-name">Async/Await</div>
+          <div class="topic-count">Promises, fetch</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🏷️</div>
+          <div class="topic-name">HTML ტეგები</div>
+          <div class="topic-count">სემანტიკა</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">📐</div>
+          <div class="topic-name">Flexbox</div>
+          <div class="topic-count">layout სისტემა</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🔲</div>
+          <div class="topic-name">CSS Grid</div>
+          <div class="topic-count">2D განლაგება</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🎯</div>
+          <div class="topic-name">querySelector</div>
+          <div class="topic-count">DOM შერჩევა</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🖱️</div>
+          <div class="topic-name">Events</div>
+          <div class="topic-count">click, input, scroll</div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">💾</div>
+          <div class="topic-name">localStorage</div>
+          <div class="topic-count">მონაცემების შენახვა</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CTA ─── -->
+    <section class="cta-banner">
+      <h2>დაიწყე <span style="color: var(--js)">სწავლა</span> დღეს</h2>
+      <p>36+ გაკვეთილი, ქართულად ახსნა, ყველაფერი ერთ ადგილას.</p>
+      <div class="cta-actions">
+        <a href="#courses" class="btn-primary">კურსების ნახვა →</a>
+        <a href="#about" class="btn-secondary">გაიგე მეტი</a>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span style="color: var(--js)">{</span>CodeMentor JS<span
+              style="color: var(--js)"
+              >}</span
+            >
+          </div>
+          <p>
+            სასწავლო პლათფორმა ქართველი დეველოპერებისთვის. JavaScript, HTML, CSS
+            და DOM — ნულიდან პირველ პროექტამდე.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>კურსები</h4>
+          <ul>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>DOM API</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>კომუნიტი</h4>
+          <ul>
+            <li><a href="#">Discord</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>დაგვიკავშირდი</h4>
+          <ul>
+            <li>E-mail: salome.sali9909@gmail.com</li>
+            <li>TEL: +995 555 333 542</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="js-badge">JavaScript Powered</span>
+      </div>
+    </footer>
+  </body>
+</html>
